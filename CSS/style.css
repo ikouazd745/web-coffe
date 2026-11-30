@@ -22,7 +22,7 @@
 
 
     .cta-text {
-        color: #333;
+        color: #ffffff;
         /* Color del texto oscuro */
         font-size: 28px;
         font-weight: bold;
@@ -48,7 +48,7 @@
         /* Texto en mayúsculas */
     }
     .cta-background {
-        background-color: #2e1515;
+        background-color: #3b141c;
         /* Color de fondo del contenedor */
   /*      padding: 50px 0;*/
         /* Relleno superior e inferior */
@@ -64,11 +64,20 @@
         /* Relleno superior e inferior, y lateral */
     }
 
-.cta-letrageneral{
+.cta-logo{
     @import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
   font-family: "Roboto Mono", monospace;
   font-optical-sizing: auto;
+font-weight: 400;
+  font-style: normal;
+  font-size: 4rem; /* Tamaño más grande (equivale a 64px) */
+  text-align: center; /* Lo centra horizontalmente */
+  width: 100%; /* Asegura que ocupe todo el ancho para poder centrarse */
+
+}
+  .courier-prime-regular {
+    @import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+  font-family: "Courier Prime", monospace;
   font-weight: 400;
   font-style: normal;
 }
-
