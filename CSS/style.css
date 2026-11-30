@@ -47,3 +47,28 @@
         text-transform: uppercase;
         /* Texto en mayúsculas */
     }
+    .cta-background {
+        background-color: #2e1515;
+        /* Color de fondo del contenedor */
+  /*      padding: 50px 0;*/
+        /* Relleno superior e inferior */
+    }
+    .cta-navbar {
+        display: flex;
+        /* Utiliza flexbox para la disposición */
+        justify-content: space-between;
+        /* Espacio entre los elementos */
+        align-items: center;
+        /* Alinea los elementos verticalmente al centro */
+        padding: 20px 50px;
+        /* Relleno superior e inferior, y lateral */
+    }
+
+.cta-letrageneral{
+    @import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
