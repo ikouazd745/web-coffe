@@ -1,83 +1,123 @@
- *{
-        margin:0;
-        padding:0;
-        box-sizing: border-box;
-    }
-    .cta-container {
-        background-image: url("hero1.jpg");
-        /* Imagen de fondo */
-        background-size: cover;
-        /* Ajusta la imagen al contenedor */
-        background-position: center;
-        /* Centra la imagen verticalmente y la coloca en la parte superior */
-        background-repeat: no-repeat;
-        /* No se repite la imagen de fondo */
-        background-attachment: scroll;
-        /* Fondo desplazable con el contenido */
-        text-align: center;
-        /* Alineación del contenido al centro */
-        padding: 200px;
-        height: 100vh;
-    }
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ .cta-container {
+     background-image: url("hero1.jpg");
+     /* Imagen de fondo */
+     background-size: cover;
+     /* Ajusta la imagen al contenedor */
+     background-position: center;
+     /* Centra la imagen verticalmente y la coloca en la parte superior */
+     background-repeat: no-repeat;
+     /* No se repite la imagen de fondo */
+     background-attachment: scroll;
+     /* Fondo desplazable con el contenido */
+     text-align: center;
+     /* Alineación del contenido al centro */
+     padding: 200px;
+     height: 100vh;
+ }
 
 
-    .cta-text {
-        color: #ffffff;
-        /* Color del texto oscuro */
-        font-size: 28px;
-        font-weight: bold;
-        padding-bottom: 50px;
-    }
+ .cta-text {
+     color: #ffffff;
+     /* Color del texto oscuro */
+     font-size: 28px;
+     font-weight: bold;
+     padding-bottom: 50px;
+ }
 
 
-    .cta-button {
-        background-color: #626bb2;
-        /* Color de fondo del botón */
-        color: #fff;
-        /* Color del texto del botón en blanco */
-        padding: 15px 30px;
-        /* Relleno del botón */
-        border: none;
-        /* Sin borde */
-        border-radius: 5px;
-        /* Bordes redondeados */
-        font-size: 20px;
-        cursor: pointer;
-        /* Cambio de cursor al pasar el ratón */
-        text-transform: uppercase;
-        /* Texto en mayúsculas */
-    }
-    .cta-background {
-        background-color: #3b141c;
-        /* Color de fondo del contenedor */
-  /*      padding: 50px 0;*/
-        /* Relleno superior e inferior */
-    }
-    .cta-navbar {
-        display: flex;
-        /* Utiliza flexbox para la disposición */
-        justify-content: space-between;
-        /* Espacio entre los elementos */
-        align-items: center;
-        /* Alinea los elementos verticalmente al centro */
-        padding: 20px 50px;
-        /* Relleno superior e inferior, y lateral */
-    }
+ .cta-button {
+     background-color: #626bb2;
+     /* Color de fondo del botón */
+     color: #fff;
+     /* Color del texto del botón en blanco */
+     padding: 15px 30px;
+     /* Relleno del botón */
+     border: none;
+     /* Sin borde */
+     border-radius: 5px;
+     /* Bordes redondeados */
+     font-size: 20px;
+     cursor: pointer;
+     /* Cambio de cursor al pasar el ratón */
+     text-transform: uppercase;
+     /* Texto en mayúsculas */
+ }
 
-.cta-logo{
-    @import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
-  font-family: "Roboto Mono", monospace;
-  font-optical-sizing: auto;
-font-weight: 400;
-  font-style: normal;
-  font-size: 4rem; /* Tamaño más grande (equivale a 64px) */
-  text-align: center; /* Lo centra horizontalmente */
-  width: 100%; /* Asegura que ocupe todo el ancho para poder centrarse */
+ .cta-background {
+     /* Color de fondo del contenedor */
+     background-color: #3b141c;
+    /*      padding: 50px 0;*/
+            
+ }
 
-}
-  .courier-prime-regular {
-    @import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-  font-family: "Courier Prime", monospace;
-  font-weight: 400;
-  font-style: normal;
-}
+ .cta-navbar {
+     display: flex;
+     /* Utiliza flexbox para la disposición */
+     justify-content: space-between;
+     /* Espacio entre los elementos */
+     align-items: center;
+     /* Alinea los elementos verticalmente al centro */
+     padding: 20px 50px;
+     /* Relleno superior e inferior, y lateral */
+    background-color: #3b141c;
+    list-style-type: none;
+ }
+
+ .cta-logo {
+     @import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+     font-family: "Roboto Mono", monospace;
+     font-optical-sizing: auto;
+     font-weight: bold;
+     color:white;
+     font-style: normal;
+     font-size: 2rem;
+     /* Tamaño más grande (equivale a 64px) */
+     text-align: center;
+     /* Lo centra horizontalmente */
+     width: 100%;
+     /* Asegura que ocupe todo el ancho para poder centrarse */
+     cursor: pointer;  
+
+ }
+
+ .courier-prime-regular {
+     @import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+     font-family: "Courier Prime", monospace;
+     font-weight: 400;
+     font-style: normal;
+ }
+ .cta-image{
+     width: 45%;
+     max-width: 100px;
+     /* Ajusta el tamaño máximo de la imagen */
+     height: auto;
+     /* Mantiene la proporción de la imagen */
+     margin-top: 20px;
+     /* Espacio superior */
+     /* Alinea la imagen a la derecha */
+     padding-right: 50px;
+     padding-left: 50px;
+ 
+    }
+ .cta-nav-links {
+     list-style-type: none;
+     /* Elimina los puntos de la lista */
+     display: flex;
+     /* Muestra los elementos en línea */
+     gap: 20px;
+     /* Espacio entre los elementos */
+ }
+ .cta-text-cabecera {
+     color: #ffffff;
+     /* Color del texto oscuro */
+     font-size: 28px;
+     font-weight: bold;
+     float: left;
+     padding: center;
+ }
