@@ -1,7 +1,4 @@
-/* =========================
-   COFFEE - CABECERA
-   Estilos para las clases del HTML proporcionado
-   ========================= */
+
 
 /* 1. Reset y variables */
 :root {
@@ -9,22 +6,27 @@
     --color-acento: #f3961c;
     --color-texto: #ffffff;
     --color-texto-oscuro: #2b1712;
+    --color-about: #f9f4f4;
 }
 
+/* 2. Reset básico */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* 2. Estilos generales */
+/* 3. Estilos generales */
 body {
     font-family: "Courier New", Courier, monospace;
     background-color: var(--color-fondo);
     color: var(--color-texto);
 }
 
-/* 3. Cabecera y barra de navegación */
+/* =========================
+   CABECERA / COFFEE
+   ========================= */
+
 .cta-background {
     min-height: 100vh;
     background-color: var(--color-fondo);
@@ -70,7 +72,7 @@ body {
     color: var(--color-acento);
 }
 
-/* 4. Sección principal / bienvenida */
+/* Sección principal */
 .cta-text {
     width: 90%;
     max-width: 1300px;
@@ -85,7 +87,6 @@ body {
     row-gap: 18px;
 }
 
-/* Primer bloque: subtítulo y título principal */
 .cta-text > div:first-child {
     flex: 0 0 47%;
 }
@@ -105,7 +106,7 @@ body {
     font-weight: bold;
 }
 
-/* 5. Imagen de la taza */
+/* Imagen de café */
 .cta-image {
     flex: 0 0 47%;
     display: flex;
@@ -121,7 +122,7 @@ body {
     object-fit: contain;
 }
 
-/* 6. Botones */
+/* Botones */
 .cta-button-container {
     flex: 0 0 47%;
     display: flex;
@@ -154,7 +155,7 @@ body {
     transform: translateY(-2px);
 }
 
-/* 7. Texto de bienvenida */
+/* Texto de bienvenida */
 .cta-text > div:last-child {
     flex: 0 0 47%;
 }
@@ -166,7 +167,65 @@ body {
     line-height: 1.7;
 }
 
-/* 8. Adaptación a móviles */
+/* =========================
+   ABOUT US
+   ========================= */
+
+.about {
+    background-color: var(--color-about);
+    color: #000000;
+    padding: 100px 5%;
+}
+
+.about-contenido {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+
+.about-imagen {
+    flex: 0 0 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-imagen img {
+    display: block;
+    width: 400px;
+    height: 400px;
+    max-width: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.about-texto {
+    flex: 1;
+    text-align: center;
+    color: #000000;
+}
+
+.about-texto h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.about-texto p {
+    font-size: 16px;
+    line-height: 2;
+}
+
+/* =========================
+   ADAPTACIÓN A MÓVILES
+   ========================= */
+
 @media (max-width: 700px) {
     .cta-navbar {
         padding: 22px 0;
@@ -210,4 +269,32 @@ body {
     .cta-image img {
         max-width: 360px;
     }
+
+    .about {
+        padding: 60px 6%;
+    }
+
+    .about-contenido {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .about-imagen {
+        flex-basis: auto;
+        width: 100%;
+    }
+
+    .about-imagen img {
+        width: 280px;
+        height: 280px;
+    }
+
+    .about-texto h2 {
+        font-size: 24px;
+    }
+
+    .about-texto p {
+        font-size: 14px;
+    }
 }
+
